@@ -30,6 +30,8 @@ brand-assets/
 ├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
 ├── LICENSE                ← all rights reserved
 ├── TRADEMARKS.md          ← the names and marks
+├── logos/                 ← the mandala and the Plants and Miracles mandala as Christopher added them; in
+│                            logos/clear/, the mandala with a clear ground and its rays, and the golden heart
 └── raster/                ← the golden heart with a clear ground, at 256, 128 and 64 px (below)
 ```
 
