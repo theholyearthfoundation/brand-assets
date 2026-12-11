@@ -1,0 +1,12 @@
+# PUBLIC-LANE-MEDIA.txt: folders whose pictures this public repository publishes on purpose.
+#
+# One folder per line, relative to this repository's root, under a header that says who chose it and when. A listed
+# folder covers its subfolders. It opens pictures and fonts whose bytes match their names, and nothing else. The
+# tripwire (my-template/scripts/scan-public-lane.sh, run with --media on this file) reads everything else as before.
+#
+# Christopher approved both folders on Dec 11, 2026 ("Yes, approve both"); a helper wrote the lines down. A helper
+# never decides one. What is in each folder and where each picture came from: logos/README.md and README.md.
+
+approved by Christopher Wilson | 2026-12-11
+logos
+raster
