@@ -10,7 +10,7 @@ them was changed, and their names are his.
 
 | File | What it shows | Where it came from |
 |---|---|---|
-| `THEF_mandela.jpeg` | The foundation's mandala: a golden sphere that holds a heart, a crescent and a star, with rays all round, on black. 1223 by 1286 pixels | Added by Christopher. Brought onto this branch on 2026-12-11. Where the picture was first saved from is not written down here yet |
+| `THEF_mandela.jpeg` | The foundation's mandala: a golden sphere that holds a heart, a crescent and a star, with rays all round, on black. 1223 by 1286 pixels | Christopher originally downloaded it from the foundation's own website, which is built on Wix (his word, 2026-12-12). He added it by hand and brought it onto this branch on 2026-12-11. Isaiah (Kenney), the foundation's founder, holds the original files. A master file from him replaces this picture |
 | `P&M_mandela.avif` | The Plants and Miracles mandala: a sphere that holds a heart with leaves, with rays, on black. 398 by 430 pixels | Saved by Christopher from iamoneself.com, the I Am One Self retreats site. Brought onto this branch on 2026-12-11 |
 
 So that anyone can tell the files are unchanged, here are their fingerprints (SHA-256):
