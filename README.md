@@ -29,7 +29,10 @@ brand-assets/
 ├── README.md              ← you are here
 ├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
 ├── LICENSE                ← all rights reserved
-└── TRADEMARKS.md          ← the names and marks
+├── TRADEMARKS.md          ← the names and marks
+├── logos/                 ← the mandala and the Plants and Miracles mandala as Christopher added them; in
+│                            logos/clear/, the mandala with a clear ground and its rays, and the golden heart
+└── raster/                ← the golden heart with a clear ground, at 256, 128 and 64 px (below)
 ```
 
 Planned layout as real assets arrive:
@@ -47,9 +50,17 @@ raster/            .png (transparent) and .jpg exports at standard sizes
 | Mark | Where |
 |---|---|
 | The golden heart | [`favicon.png`](https://github.com/theholyearthfoundation/theholyearthfoundation.github.io/blob/main/favicon.png), [`apple-touch-icon.png`](https://github.com/theholyearthfoundation/theholyearthfoundation.github.io/blob/main/apple-touch-icon.png) (site icons, not masters) |
+| The golden heart, clear, for small places | [`raster/golden-heart-clear-256.png`](raster/golden-heart-clear-256.png), `-128.png`, `-64.png`: cut close from `apple-touch-icon.png` (below) |
 | The builders' mark | [`profile/assets/builders-mark.svg`](https://github.com/theholyearthfoundation/.github/blob/main/profile/assets/builders-mark.svg) |
 | Banners and watermarks | [`profile/assets/`](https://github.com/theholyearthfoundation/.github/tree/main/profile/assets) |
 | What each mark means | [the `.github` repository's `TRADEMARKS.md`](https://github.com/theholyearthfoundation/.github/blob/main/TRADEMARKS.md) |
+
+**The golden heart in `raster/` (2026-12-08).** The site's icon already has a clear ground; it was cut close round the
+heart and its rim (a little of the glow kept), so the heart fills a small icon, and scaled. Nothing was redrawn or
+recoloured. Made by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]) for Christopher, who looks after these
+pages. **No 1024 px file:** the clearest copy of the heart on the foundation's pages is about 130 px across, and a
+1024 px picture made from it would only be a blur. The master file is needed for that. The 256 px file is already
+enlarged from it, so it is soft. The builders' mark is a drawing with no ground of its own, so it needed nothing.
 
 ## 🎨 Palette
 
