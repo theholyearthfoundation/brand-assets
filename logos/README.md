@@ -11,6 +11,7 @@ them was changed, and their names are his.
 | File | What it shows | Where it came from |
 |---|---|---|
 | `THEF_mandela.jpeg` | The foundation's mandala: a golden sphere that holds a heart, a crescent and a star, with rays all round, on black. 1223 by 1286 pixels | Christopher originally downloaded it from the foundation's own website, which is built on Wix (his word, 2026-12-12). He added it by hand and brought it onto this branch on 2026-12-11. Isaiah (Kenney), the foundation's founder, holds the original files. A master file from him replaces this picture |
+| `THEF_mandela-redraw.svg` | A vector redraw of `THEF_mandela.jpeg`, drawn by hand on 2026-12-14 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]), for the foundation to accept or refuse; **the original stays the mark**. Simplified: the glass, the glow and the fine rays become plain gradients and 61 lines at the measured angles; the heart, crescent, star and cross sit on the picture's own lines | Measured from `THEF_mandela.jpeg`; no outside source |
 | `P&M_mandela.avif` | The Plants and Miracles mandala: a sphere that holds a heart with leaves, with rays, on black. 398 by 430 pixels | Saved by Christopher from iamoneself.com, the I Am One Self retreats site. Brought onto this branch on 2026-12-11 |
 
 So that anyone can tell the files are unchanged, here are their fingerprints (SHA-256):
